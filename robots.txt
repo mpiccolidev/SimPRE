@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mpiccolidev.github.io/SimPRE/sitemap.xml

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SIPRE: entrenamiento inmersivo para evaluación, triage y respuesta prehospitalaria con pacientes virtuales en Meta Quest.">
+  <meta name="theme-color" content="#090d11">
+  <title>SIPRE | Entrenamiento prehospitalario inmersivo</title>
+  <link rel="canonical" href="https://mpiccolidev.github.io/SimPRE/">
+  <link rel="icon" href="assets/icon-foreground.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css?v=1">
+  <meta property="og:title" content="SIPRE | Entrenamiento prehospitalario inmersivo">
+  <meta property="og:description" content="Pacientes virtuales, lesiones configurables y escenarios de atención para aprender haciendo.">
+  <meta property="og:image" content="https://mpiccolidev.github.io/SimPRE/assets/logo-sipre.webp">
+  <meta property="og:type" content="website">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('sipre-theme')||'dark';document.documentElement.lang=localStorage.getItem('sipre-lang')||'es'}catch(e){}</script>
+  <script defer src="site.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="SIPRE">
+        <img src="assets/icon-foreground.webp" width="42" height="42" alt="">
+        <span>SIPRE</span>
+      </a>
+      <nav class="links" id="main-nav" aria-label="Navegación principal">
+        <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
+        <a href="#pacientes" data-es="Pacientes" data-en="Patients">Pacientes</a>
+        <a href="#metodo" data-es="Metodología" data-en="Method">Metodología</a>
+        <a href="#tecnologia" data-es="Tecnología" data-en="Technology">Tecnología</a>
+        <a href="support.html" data-es="Soporte" data-en="Support">Soporte</a>
+      </nav>
+      <div class="controls">
+        <button class="control lang active" type="button" data-lang="es" aria-label="Español">ES</button>
+        <button class="control lang" type="button" data-lang="en" aria-label="English">EN</button>
+        <button class="control theme" id="theme" type="button" aria-label="Cambiar tema"><span aria-hidden="true">◐</span></button>
+        <button class="menu" id="menu" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="pulse-line" aria-hidden="true"><span></span></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy reveal">
+          <span class="eyebrow" data-es="C&S VR LAB / META QUEST / UNITY" data-en="C&S VR LAB / META QUEST / UNITY">C&amp;S VR LAB / META QUEST / UNITY</span>
+          <h1 data-es="La emergencia empieza antes de actuar." data-en="Emergency response begins before you act.">La emergencia empieza antes de actuar.</h1>
+          <p class="hero-lede" data-es="SIPRE convierte la evaluación de pacientes, el triage y la toma de decisiones en una experiencia inmersiva que se puede observar, repetir y mejorar." data-en="SIPRE turns patient assessment, triage and decision-making into an immersive experience that can be observed, repeated and improved.">SIPRE convierte la evaluación de pacientes, el triage y la toma de decisiones en una experiencia inmersiva que se puede observar, repetir y mejorar.</p>
+          <div class="actions">
+            <a class="btn" href="#experiencia"><span data-es="Conocé SIPRE" data-en="Discover SIPRE">Conocé SIPRE</span> <b>↘</b></a>
+            <a class="secondary" href="mailto:vrlab.cys@gmail.com?subject=SIPRE%20-%20Demostraci%C3%B3n"><span data-es="Solicitar una demo" data-en="Request a demo">Solicitar una demo</span> ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-system reveal" aria-label="Interfaz conceptual de SIPRE">
+          <div class="system-head"><span>SIPRE / PATIENT 04</span><span class="live"><i></i> SIM ACTIVE</span></div>
+          <div class="patient-stage">
+            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+            <div class="logo-halo"></div>
+            <img class="hero-logo" src="assets/logo-sipre.webp" alt="Símbolo de SIPRE" width="360" height="360">
+            <span class="marker marker-a">A<span>01</span></span>
+            <span class="marker marker-b">B<span>07</span></span>
+            <span class="marker marker-c">C<span>12</span></span>
+          </div>
+          <div class="vitals">
+            <div><small>STATUS</small><strong data-es="EVALUACIÓN" data-en="ASSESSMENT">EVALUACIÓN</strong></div>
+            <div><small>SCENARIO</small><strong>TRAUMA</strong></div>
+            <div><small>MODE</small><strong>GUIDED</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-note"><span>01</span><i></i><span data-es="EXPLORAR" data-en="EXPLORE">EXPLORAR</span></div>
+    </section>
+
+    <section class="metrics" aria-label="Características principales">
+      <div class="wrap metrics-grid">
+        <article><strong>10</strong><span data-es="pacientes virtuales base" data-en="base virtual patients">pacientes virtuales base</span></article>
+        <article><strong>45</strong><span data-es="lesiones configurables" data-en="configurable injuries">lesiones configurables</span></article>
+        <article><strong>VR</strong><span data-es="práctica inmersiva en Meta Quest" data-en="immersive practice on Meta Quest">práctica inmersiva en Meta Quest</span></article>
+        <article><strong>∞</strong><span data-es="intentos para volver a aprender" data-en="attempts to learn again">intentos para volver a aprender</span></article>
+      </div>
+    </section>
+
+    <section class="wrap section intro" id="experiencia">
+      <div class="section-index">01</div>
+      <div class="section-copy reveal">
+        <span class="eyebrow" data-es="ENTRENAMIENTO INMERSIVO" data-en="IMMERSIVE TRAINING">ENTRENAMIENTO INMERSIVO</span>
+        <h2 data-es="Evaluar. Priorizar. Intervenir." data-en="Assess. Prioritize. Intervene.">Evaluar. Priorizar. Intervenir.</h2>
+        <p class="lede" data-es="El alumno entra en una situación clínica, observa al paciente y decide cómo avanzar. El instructor puede guiar el ejercicio, introducir variantes y revisar el razonamiento detrás de cada acción." data-en="The learner enters a clinical situation, observes the patient and decides how to proceed. The instructor can guide the exercise, introduce variations and review the reasoning behind each action.">El alumno entra en una situación clínica, observa al paciente y decide cómo avanzar. El instructor puede guiar el ejercicio, introducir variantes y revisar el razonamiento detrás de cada acción.</p>
+      </div>
+      <div class="experience-grid reveal">
+        <article><span class="icon">◎</span><h3 data-es="Observación clínica" data-en="Clinical observation">Observación clínica</h3><p data-es="Reconocé el estado general, la postura, las lesiones visibles y los indicadores relevantes del caso." data-en="Identify overall condition, posture, visible injuries and the relevant indicators of each case.">Reconocé el estado general, la postura, las lesiones visibles y los indicadores relevantes del caso.</p></article>
+        <article><span class="icon">⌖</span><h3 data-es="Toma de decisiones" data-en="Decision-making">Toma de decisiones</h3><p data-es="Priorizá acciones y aplicá un método de evaluación en un entorno seguro y controlado." data-en="Prioritize actions and apply an assessment method in a safe, controlled environment.">Priorizá acciones y aplicá un método de evaluación en un entorno seguro y controlado.</p></article>
+        <article><span class="icon">↻</span><h3 data-es="Práctica repetible" data-en="Repeatable practice">Práctica repetible</h3><p data-es="Repetí la situación con otros pacientes, lesiones, posiciones y niveles de ayuda." data-en="Repeat the situation with different patients, injuries, positions and levels of assistance.">Repetí la situación con otros pacientes, lesiones, posiciones y niveles de ayuda.</p></article>
+      </div>
+    </section>
+
+    <section class="band" id="pacientes">
+      <div class="wrap section patients-layout">
+        <div class="patients-copy reveal">
+          <span class="eyebrow" data-es="PACIENTES Y LESIONES" data-en="PATIENTS AND INJURIES">PACIENTES Y LESIONES</span>
+          <h2 data-es="Cada caso cambia lo que tenés que mirar." data-en="Every case changes what you need to see.">Cada caso cambia lo que tenés que mirar.</h2>
+          <p class="lede" data-es="SIPRE combina pacientes femeninos y masculinos con lesiones configurables, vestimenta y distintas posiciones corporales para construir ejercicios reconocibles y variados." data-en="SIPRE combines female and male patients with configurable injuries, clothing and different body positions to build varied, recognizable exercises.">SIPRE combina pacientes femeninos y masculinos con lesiones configurables, vestimenta y distintas posiciones corporales para construir ejercicios reconocibles y variados.</p>
+          <div class="patient-controls" role="tablist" aria-label="Tipos de caso">
+            <button class="case active" type="button" data-case="trauma"><span>01</span><b data-es="Trauma" data-en="Trauma">Trauma</b></button>
+            <button class="case" type="button" data-case="triage"><span>02</span><b data-es="Triage" data-en="Triage">Triage</b></button>
+            <button class="case" type="button" data-case="position"><span>03</span><b data-es="Posiciones" data-en="Positions">Posiciones</b></button>
+          </div>
+        </div>
+        <div class="case-display reveal" id="case-display">
+          <div class="display-top"><span id="case-code">CASE / TRAUMA</span><span>READY</span></div>
+          <div class="body-map" aria-hidden="true">
+            <div class="head"></div><div class="torso"></div><div class="arm left"></div><div class="arm right"></div><div class="leg left"></div><div class="leg right"></div>
+            <i class="hotspot h1"></i><i class="hotspot h2"></i><i class="hotspot h3"></i>
+          </div>
+          <div class="case-detail"><small id="case-label" data-es="BIBLIOTECA DE LESIONES" data-en="INJURY LIBRARY">BIBLIOTECA DE LESIONES</small><strong id="case-title" data-es="Configuración visual por región corporal" data-en="Visual configuration by body region">Configuración visual por región corporal</strong><p id="case-text" data-es="Seleccioná y combiná lesiones según el objetivo del ejercicio." data-en="Select and combine injuries according to the exercise objective.">Seleccioná y combiná lesiones según el objetivo del ejercicio.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="metodo">
+      <div class="section-index">03</div>
+      <span class="eyebrow" data-es="SECUENCIA DE APRENDIZAJE" data-en="LEARNING SEQUENCE">SECUENCIA DE APRENDIZAJE</span>
+      <h2 data-es="Una práctica, cuatro momentos." data-en="One practice, four stages.">Una práctica, cuatro momentos.</h2>
+      <div class="timeline reveal">
+        <article><span>01</span><div><h3 data-es="Preparar el caso" data-en="Prepare the case">Preparar el caso</h3><p data-es="El instructor define paciente, lesiones, posición y contexto." data-en="The instructor defines the patient, injuries, position and context.">El instructor define paciente, lesiones, posición y contexto.</p></div></article>
+        <article><span>02</span><div><h3 data-es="Entrar en situación" data-en="Enter the situation">Entrar en situación</h3><p data-es="El alumno observa el entorno y se aproxima al paciente." data-en="The learner observes the environment and approaches the patient.">El alumno observa el entorno y se aproxima al paciente.</p></div></article>
+        <article><span>03</span><div><h3 data-es="Evaluar y actuar" data-en="Assess and act">Evaluar y actuar</h3><p data-es="Aplica una secuencia, prioriza y registra sus decisiones." data-en="Apply a sequence, prioritize and record decisions.">Aplica una secuencia, prioriza y registra sus decisiones.</p></div></article>
+        <article><span>04</span><div><h3 data-es="Revisar y repetir" data-en="Review and repeat">Revisar y repetir</h3><p data-es="El grupo analiza el ejercicio y vuelve a intentarlo con cambios." data-en="The group reviews the exercise and retries it with changes.">El grupo analiza el ejercicio y vuelve a intentarlo con cambios.</p></div></article>
+      </div>
+    </section>
+
+    <section class="band technology" id="tecnologia">
+      <div class="wrap section tech-layout">
+        <div class="tech-visual reveal">
+          <div class="scanner"><img src="assets/logo-sipre.webp" alt="" width="360" height="360"><i></i></div>
+          <div class="scan-label"><span>IMMERSIVE TRAINING SYSTEM</span><b>SIPRE / UNITY</b></div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow" data-es="TECNOLOGÍA" data-en="TECHNOLOGY">TECNOLOGÍA</span>
+          <h2 data-es="Diseñado para aprender dentro del caso." data-en="Designed to learn inside the case.">Diseñado para aprender dentro del caso.</h2>
+          <p class="lede" data-es="Desarrollado en Unity para visores Meta Quest, SIPRE integra interacción inmersiva, pacientes 3D y herramientas de configuración para acompañar clases y ejercicios guiados." data-en="Built in Unity for Meta Quest headsets, SIPRE integrates immersive interaction, 3D patients and configuration tools for classes and guided exercises.">Desarrollado en Unity para visores Meta Quest, SIPRE integra interacción inmersiva, pacientes 3D y herramientas de configuración para acompañar clases y ejercicios guiados.</p>
+          <dl class="specs">
+            <div><dt>PLATFORM</dt><dd>Meta Quest</dd></div>
+            <div><dt>ENGINE</dt><dd>Unity 6</dd></div>
+            <div><dt>INPUT</dt><dd data-es="Manos y controladores" data-en="Hands and controllers">Manos y controladores</dd></div>
+            <div><dt>FORMAT</dt><dd data-es="Práctica guiada" data-en="Guided practice">Práctica guiada</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section audience">
+      <span class="eyebrow" data-es="APLICACIONES" data-en="APPLICATIONS">APLICACIONES</span>
+      <h2 data-es="Una herramienta para enseñar, observar y conversar." data-en="A tool for teaching, observing and discussing.">Una herramienta para enseñar, observar y conversar.</h2>
+      <div class="audience-grid reveal">
+        <article><span>EDU</span><h3 data-es="Formación sanitaria" data-en="Healthcare education">Formación sanitaria</h3><p data-es="Apoyo para clases de atención inicial, trauma y evaluación prehospitalaria." data-en="Support for initial care, trauma and prehospital assessment classes.">Apoyo para clases de atención inicial, trauma y evaluación prehospitalaria.</p></article>
+        <article><span>EMS</span><h3 data-es="Equipos de respuesta" data-en="Response teams">Equipos de respuesta</h3><p data-es="Casos repetibles para conversar sobre prioridades y coordinación." data-en="Repeatable cases for discussing priorities and coordination.">Casos repetibles para conversar sobre prioridades y coordinación.</p></article>
+        <article><span>LAB</span><h3 data-es="Demostración e investigación" data-en="Demonstration and research">Demostración e investigación</h3><p data-es="Plataforma modular para explorar nuevas formas de simulación inmersiva." data-en="A modular platform for exploring new forms of immersive simulation.">Plataforma modular para explorar nuevas formas de simulación inmersiva.</p></article>
+      </div>
+      <p class="disclaimer" data-es="SIPRE es una herramienta educativa de simulación. Complementa la formación con instructores y no sustituye protocolos, certificaciones ni práctica clínica supervisada." data-en="SIPRE is an educational simulation tool. It complements instructor-led training and does not replace protocols, certifications or supervised clinical practice.">SIPRE es una herramienta educativa de simulación. Complementa la formación con instructores y no sustituye protocolos, certificaciones ni práctica clínica supervisada.</p>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-layout">
+        <div><span class="eyebrow" data-es="DEMOSTRACIÓN GUIADA" data-en="GUIDED DEMONSTRATION">DEMOSTRACIÓN GUIADA</span><h2 data-es="Poné al equipo frente a un caso." data-en="Put your team inside a case.">Poné al equipo frente a un caso.</h2><p data-es="Coordinemos una demostración de SIPRE y exploremos juntos un escenario de entrenamiento." data-en="Schedule a SIPRE demonstration and explore a training scenario together.">Coordinemos una demostración de SIPRE y exploremos juntos un escenario de entrenamiento.</p></div>
+        <a class="btn light" href="mailto:vrlab.cys@gmail.com?subject=SIPRE%20-%20Demostraci%C3%B3n"><span data-es="Solicitar demostración" data-en="Request a demonstration">Solicitar demostración</span> ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-layout"><div class="foot-brand"><img src="assets/icon-foreground.webp" alt="" width="34" height="34"><strong>SIPRE</strong><span>C&amp;S VR LAB</span></div><div><span>© 2026</span> · <span data-es="Desarrollo: Mauro Iván Piccoli" data-en="Development: Mauro Iván Piccoli">Desarrollo: Mauro Iván Piccoli</span></div><nav><a href="support.html" data-es="Soporte" data-en="Support">Soporte</a><a href="privacy.html" data-es="Privacidad" data-en="Privacy">Privacidad</a></nav></div>
+  </footer>
+</body>
+</html>
