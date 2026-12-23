@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="style.css?v=1">
   <meta property="og:title" content="SIPRE | Entrenamiento prehospitalario inmersivo">
   <meta property="og:description" content="Pacientes virtuales, lesiones configurables y escenarios de atención para aprender haciendo.">
-  <meta property="og:image" content="https://mpiccolidev.github.io/SimPRE/assets/logo-sipre.webp">
+  <meta property="og:image" content="https://mpiccolidev.github.io/SimPRE/assets/gallery/scene-overview.webp">
   <meta property="og:type" content="website">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('sipre-theme')||'dark';document.documentElement.lang=localStorage.getItem('sipre-lang')||'es'}catch(e){}</script>
   <script defer src="site.js?v=1"></script>
@@ -27,6 +27,7 @@
       <nav class="links" id="main-nav" aria-label="Navegación principal">
         <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
         <a href="#pacientes" data-es="Pacientes" data-en="Patients">Pacientes</a>
+        <a href="#demo" data-es="Video" data-en="Video">Video</a>
         <a href="#metodo" data-es="Metodología" data-en="Method">Metodología</a>
         <a href="#tecnologia" data-es="Tecnología" data-en="Technology">Tecnología</a>
         <a href="support.html" data-es="Soporte" data-en="Support">Soporte</a>
@@ -103,7 +104,7 @@
         <div class="patients-copy reveal">
           <span class="eyebrow" data-es="PACIENTES Y LESIONES" data-en="PATIENTS AND INJURIES">PACIENTES Y LESIONES</span>
           <h2 data-es="Cada caso cambia lo que tenés que mirar." data-en="Every case changes what you need to see.">Cada caso cambia lo que tenés que mirar.</h2>
-          <p class="lede" data-es="SIPRE combina pacientes femeninos y masculinos con lesiones configurables, vestimenta y distintas posiciones corporales para construir ejercicios reconocibles y variados." data-en="SIPRE combines female and male patients with configurable injuries, clothing and different body positions to build varied, recognizable exercises.">SIPRE combina pacientes femeninos y masculinos con lesiones configurables, vestimenta y distintas posiciones corporales para construir ejercicios reconocibles y variados.</p>
+          <p class="lede" data-es="SIPRE combina pacientes femeninos y masculinos con lesiones configurables, diferentes morfologías, tonos de piel, vestimenta, animaciones y posiciones corporales para construir ejercicios reconocibles y variados." data-en="SIPRE combines female and male patients with configurable injuries, different body types, skin tones, clothing, animations and body positions to build varied, recognizable exercises.">SIPRE combina pacientes femeninos y masculinos con lesiones configurables, diferentes morfologías, tonos de piel, vestimenta, animaciones y posiciones corporales para construir ejercicios reconocibles y variados.</p>
           <div class="patient-controls" role="tablist" aria-label="Tipos de caso">
             <button class="case active" type="button" data-case="trauma"><span>01</span><b data-es="Trauma" data-en="Trauma">Trauma</b></button>
             <button class="case" type="button" data-case="triage"><span>02</span><b data-es="Triage" data-en="Triage">Triage</b></button>
@@ -121,8 +122,52 @@
       </div>
     </section>
 
-    <section class="wrap section" id="metodo">
+    <section class="wrap section demo-section" id="demo">
       <div class="section-index">03</div>
+      <div class="demo-heading">
+        <div><span class="eyebrow" data-es="VIDEO / DESARROLLO ACTUAL" data-en="VIDEO / CURRENT DEVELOPMENT">VIDEO / DESARROLLO ACTUAL</span><h2 data-es="SIPRE en acción." data-en="SIPRE in action.">SIPRE en acción.</h2></div>
+        <p class="lede" data-es="Conocé el entorno, los pacientes y las herramientas que forman parte de una sesión de entrenamiento." data-en="Discover the environment, patients and tools that are part of a training session.">Conocé el entorno, los pacientes y las herramientas que forman parte de una sesión de entrenamiento.</p>
+      </div>
+      <div class="video-shell reveal">
+        <iframe src="https://www.youtube-nocookie.com/embed/GcvBL37W6OU?rel=0" title="SIPRE — demostración del simulador" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <a class="video-link" href="https://youtu.be/GcvBL37W6OU" target="_blank" rel="noopener noreferrer"><span data-es="Abrir en YouTube" data-en="Open on YouTube">Abrir en YouTube</span> ↗</a>
+    </section>
+
+    <section class="band" id="modulos">
+      <div class="wrap section">
+        <span class="eyebrow" data-es="SISTEMA MODULAR" data-en="MODULAR SYSTEM">SISTEMA MODULAR</span>
+        <h2 data-es="De la escena al procedimiento." data-en="From the scene to the procedure.">De la escena al procedimiento.</h2>
+        <p class="lede modules-lede" data-es="Los paneles docentes permiten configurar pacientes y trabajar diferentes instancias de la primera respuesta desde una interfaz común." data-en="Instructor panels make it possible to configure patients and work through different stages of first response from a common interface.">Los paneles docentes permiten configurar pacientes y trabajar diferentes instancias de la primera respuesta desde una interfaz común.</p>
+        <div class="module-grid reveal">
+          <a href="assets/gallery/module-patients.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-patients.webp" alt="Configuración de pacientes" loading="lazy"><span><b>01</b><em data-es="Pacientes" data-en="Patients">Pacientes</em></span></a>
+          <a href="assets/gallery/module-triage.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-triage.webp" alt="Panel de triage" loading="lazy"><span><b>02</b><em>Triage</em></span></a>
+          <a href="assets/gallery/module-monitor.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-monitor.webp" alt="Monitor de paciente" loading="lazy"><span><b>03</b><em data-es="Monitor" data-en="Patient monitor">Monitor</em></span></a>
+          <a href="assets/gallery/module-phtls.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-phtls.webp" alt="Evaluación PHTLS" loading="lazy"><span><b>04</b><em>PHTLS</em></span></a>
+          <a href="assets/gallery/module-dea.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-dea.webp" alt="Panel de DEA y RCP" loading="lazy"><span><b>05</b><em data-es="DEA / RCP" data-en="AED / CPR">DEA / RCP</em></span></a>
+          <a href="assets/gallery/module-airway.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-airway.webp" alt="Panel de vía aérea y oxígeno" loading="lazy"><span><b>06</b><em data-es="Vía aérea" data-en="Airway">Vía aérea</em></span></a>
+          <a href="assets/gallery/module-abo.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-abo.webp" alt="Simulador de tipificación ABO Rh" loading="lazy"><span><b>07</b><em>ABO / Rh</em></span></a>
+          <a href="assets/gallery/module-fast.webp" target="_blank" rel="noopener"><img src="assets/gallery/module-fast.webp" alt="Simulador de ecografía FAST" loading="lazy"><span><b>08</b><em>FAST</em></span></a>
+        </div>
+        <p class="module-note" data-es="También incluye TCCC, 9-Line MEDEVAC, CBRNE, medicamentos, trauma, clima e iluminación." data-en="It also includes TCCC, 9-Line MEDEVAC, CBRNE, medication, trauma, weather and lighting modules.">También incluye TCCC, 9-Line MEDEVAC, CBRNE, medicamentos, trauma, clima e iluminación.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="escenarios">
+      <span class="eyebrow" data-es="ESCENARIOS Y LOGÍSTICA" data-en="SCENARIOS AND LOGISTICS">ESCENARIOS Y LOGÍSTICA</span>
+      <h2 data-es="Un entorno para organizar la respuesta." data-en="An environment for organizing the response.">Un entorno para organizar la respuesta.</h2>
+      <p class="lede gallery-lede" data-es="Escenarios inspirados en locaciones argentinas, ambulancias, camillas, bolsos trasladables y equipamiento médico conectan la evaluación con la organización operativa." data-en="Scenarios inspired by Argentine locations, ambulances, stretchers, transportable bags and medical equipment connect assessment with operational organization.">Escenarios inspirados en locaciones argentinas, ambulancias, camillas, bolsos trasladables y equipamiento médico conectan la evaluación con la organización operativa.</p>
+      <div class="scene-grid reveal">
+        <a class="scene-wide" href="assets/gallery/scene-ambulance.webp" target="_blank" rel="noopener"><img src="assets/gallery/scene-ambulance.webp" alt="Ambulancia y escenario urbano de SIPRE" loading="lazy"><span data-es="Unidad móvil y entorno urbano" data-en="Mobile unit and urban environment">Unidad móvil y entorno urbano</span></a>
+        <a href="assets/gallery/scene-interior.webp" target="_blank" rel="noopener"><img src="assets/gallery/scene-interior.webp" alt="Interior de ambulancia" loading="lazy"><span data-es="Interior equipado" data-en="Equipped interior">Interior equipado</span></a>
+        <a href="assets/gallery/scene-triage.webp" target="_blank" rel="noopener"><img src="assets/gallery/scene-triage.webp" alt="Paciente en escenario urbano" loading="lazy"><span data-es="Atención en escena" data-en="On-scene care">Atención en escena</span></a>
+        <a href="assets/gallery/scene-overview.webp" target="_blank" rel="noopener"><img src="assets/gallery/scene-overview.webp" alt="Vista general del escenario" loading="lazy"><span data-es="Escenario escalable" data-en="Scalable scenario">Escenario escalable</span></a>
+        <a href="assets/gallery/scene-patient.webp" target="_blank" rel="noopener"><img src="assets/gallery/scene-patient.webp" alt="Paciente virtual" loading="lazy"><span data-es="Pacientes configurables" data-en="Configurable patients">Pacientes configurables</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="metodo">
+      <div class="section-index">05</div>
       <span class="eyebrow" data-es="SECUENCIA DE APRENDIZAJE" data-en="LEARNING SEQUENCE">SECUENCIA DE APRENDIZAJE</span>
       <h2 data-es="Una práctica, cuatro momentos." data-en="One practice, four stages.">Una práctica, cuatro momentos.</h2>
       <div class="timeline reveal">
@@ -162,6 +207,17 @@
         <article><span>LAB</span><h3 data-es="Demostración e investigación" data-en="Demonstration and research">Demostración e investigación</h3><p data-es="Plataforma modular para explorar nuevas formas de simulación inmersiva." data-en="A modular platform for exploring new forms of immersive simulation.">Plataforma modular para explorar nuevas formas de simulación inmersiva.</p></article>
       </div>
       <p class="disclaimer" data-es="SIPRE es una herramienta educativa de simulación. Complementa la formación con instructores y no sustituye protocolos, certificaciones ni práctica clínica supervisada." data-en="SIPRE is an educational simulation tool. It complements instructor-led training and does not replace protocols, certifications or supervised clinical practice.">SIPRE es una herramienta educativa de simulación. Complementa la formación con instructores y no sustituye protocolos, certificaciones ni práctica clínica supervisada.</p>
+    </section>
+
+    <section class="band" id="recursos">
+      <div class="wrap section">
+        <span class="eyebrow" data-es="DOCUMENTACIÓN" data-en="DOCUMENTATION">DOCUMENTACIÓN</span>
+        <h2 data-es="Explorá el proyecto SIPRE 2026." data-en="Explore the SIPRE 2026 project.">Explorá el proyecto SIPRE 2026.</h2>
+        <div class="resource-grid reveal">
+          <article><span>PDF · 2.6 MB</span><h3 data-es="Presentación optimizada" data-en="Optimized presentation">Presentación optimizada</h3><p data-es="Versión liviana para consultar desde cualquier dispositivo." data-en="Lightweight version for viewing on any device.">Versión liviana para consultar desde cualquier dispositivo.</p><a class="btn" href="https://drive.google.com/file/d/10SUPJhmJPDhH7B25zJFX9u-SuK06DPpe/view" target="_blank" rel="noopener noreferrer"><span data-es="Abrir PDF" data-en="Open PDF">Abrir PDF</span> ↗</a></article>
+          <article><span>PDF · 29 MB</span><h3 data-es="Presentación completa" data-en="Full presentation">Presentación completa</h3><p data-es="Documento original con el material visual en máxima calidad." data-en="Original document with visual material at full quality.">Documento original con el material visual en máxima calidad.</p><a class="secondary" href="https://drive.google.com/file/d/1ZRl3KEXNH5euGjDHt3lN0mx9HqpYbSNa/view" target="_blank" rel="noopener noreferrer"><span data-es="Ver en Drive" data-en="View on Drive">Ver en Drive</span> ↗</a></article>
+        </div>
+      </div>
     </section>
 
     <section class="cta">
