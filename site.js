@@ -73,6 +73,29 @@
   }), { threshold: .12 });
   document.querySelectorAll('.reveal').forEach(node => observer.observe(node));
 
+  const historyLine = document.querySelector('.history-line');
+  let historyTicking = false;
+  function updateHistoryProgress() {
+    historyTicking = false;
+    if (!historyLine) return;
+    const rect = historyLine.getBoundingClientRect();
+    const start = window.innerHeight * .64;
+    const travel = Math.max(1, rect.height - window.innerHeight * .28);
+    const progress = Math.max(0, Math.min(1, (start - rect.top) / travel));
+    historyLine.style.setProperty('--history-progress', progress.toFixed(4));
+    historyLine.querySelectorAll('article').forEach(article => {
+      article.classList.toggle('passed', article.getBoundingClientRect().top < window.innerHeight * .56);
+    });
+  }
+  function requestHistoryUpdate() {
+    if (historyTicking) return;
+    historyTicking = true;
+    requestAnimationFrame(updateHistoryProgress);
+  }
+  window.addEventListener('scroll', requestHistoryUpdate, { passive: true });
+  window.addEventListener('resize', requestHistoryUpdate);
+  updateHistoryProgress();
+
   const canvases = [...document.querySelectorAll('canvas[data-wave]')];
   const contexts = new Map();
   function fitCanvas(canvas) {
